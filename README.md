@@ -1,0 +1,1 @@
+<img src="./terminal.svg" width="100%" alt="$ whoami: backend engineer / stack: Go, PHP, TypeScript, Laravel, MySQL, Cloudflare, AWS / workflow: Claude Code, GitHub Actions, local LLM, Shell / now: automating dev workflows with AI agents">

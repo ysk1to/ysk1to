@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+<style>
+.win{fill:#0d1117}.bar{fill:#161b22}
+.cmd{font:15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#7ee787}.out{font:15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#c9d1d9}
+.cover{fill:#0d1117;transform-box:fill-box;transform-origin:right;animation-fill-mode:both}
+@keyframes type{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+</style>
+<rect class="win" width="600" height="300" rx="10"/>
+<path class="bar" d="M0 10a10 10 0 0 1 10-10h580a10 10 0 0 1 10 10v20H0z"/>
+<circle cx="18" cy="15" r="5" fill="#ff5f57"/><circle cx="36" cy="15" r="5" fill="#febc2e"/><circle cx="54" cy="15" r="5" fill="#28c840"/>
+<text x="24" y="64" class="cmd">$ whoami</text><rect x="22" y="47" width="560" height="24" class="cover" style="animation:type 0.48s steps(8) 0.4s both"/><text x="24" y="90" class="out" style="animation:show .01s 1.1800000000000002s both">backend engineer</text><text x="24" y="116" class="cmd">$ cat stack.txt</text><rect x="22" y="99" width="560" height="24" class="cover" style="animation:type 0.90s steps(15) 1.6800000000000002s both"/><text x="24" y="142" class="out" style="animation:show .01s 2.88s both">Go · PHP · TypeScript · Laravel · MySQL · Cloudflare · AWS</text><text x="24" y="168" class="cmd">$ cat workflow.txt</text><rect x="22" y="151" width="560" height="24" class="cover" style="animation:type 1.08s steps(18) 3.38s both"/><text x="24" y="194" class="out" style="animation:show .01s 4.76s both">Claude Code · GitHub Actions · local LLM · Shell</text><text x="24" y="220" class="cmd">$ echo $NOW</text><rect x="22" y="203" width="560" height="24" class="cover" style="animation:type 0.66s steps(11) 5.26s both"/><text x="24" y="246" class="out" style="animation:show .01s 6.22s both">automating dev workflows with AI agents</text><text x="24" y="272" class="cmd" style="animation:show .01s 6.72s both">$ <tspan class="cur">█</tspan></text>
+</svg>
